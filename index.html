@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project UDAAN</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      line-height:1.6;
+      color:#222;
+      background:#ffffff;
+    }
+    a{text-decoration:none;color:#2563eb;}
+    header{
+      position:sticky;
+      top:0;
+      background:#fff;
+      border-bottom:1px solid #eee;
+      z-index:1000;
+    }
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:20px;
+    }
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+    nav ul li a{
+      font-weight:600;
+      color:#333;
+    }
+    .hero{
+      background:#f8fafc;
+      text-align:center;
+      padding:80px 20px;
+    }
+    .hero h1{
+      font-size:2.5rem;
+      margin-bottom:10px;
+    }
+    .hero p{
+      max-width:700px;
+      margin:10px auto 25px;
+      font-size:1.1rem;
+    }
+    .btn{
+      display:inline-block;
+      background:#2563eb;
+      color:#fff;
+      padding:12px 25px;
+      border-radius:6px;
+      margin:5px;
+    }
+    section{
+      padding:60px 20px;
+    }
+    h2{
+      text-align:center;
+      margin-bottom:20px;
+      font-size:2rem;
+    }
+    .text-center{
+      text-align:center;
+      max-width:850px;
+      margin:auto;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+    .card{
+      border:1px solid #eee;
+      padding:25px;
+      border-radius:10px;
+      background:#fff;
+    }
+    .card h3{
+      margin-bottom:10px;
+    }
+    .highlight{
+      background:#f1f5f9;
+    }
+    footer{
+      background:#0f172a;
+      color:#fff;
+      padding:40px 20px;
+    }
+    footer a{color:#93c5fd;}
+    .footer-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+    .copyright{
+      text-align:center;
+      margin-top:20px;
+      font-size:0.9rem;
+      opacity:0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <strong>Project UDAAN</strong>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#join">Join</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Making Every Step Count</h1>
+  <p>
+    Project UDAAN is a community-driven initiative empowering children,
+    youth, and communities through education, awareness, life skills,
+    and consistent human connection.
+  </p>
+  <a href="#projects" class="btn">Explore Our Work</a>
+  <a href="#join" class="btn">Join Our Mission</a>
+</section>
+
+<section id="about">
+  <h2>About Project UDAAN</h2>
+  <p class="text-center">
+    Project UDAAN is not an NGO, not a paid program, and not a temporary campaign.
+    It is a growing community of volunteers, educators, mentors, and changemakers
+    who believe that real change begins by showing up—again and again.
+  </p>
+</section>
+
+<section id="projects" class="highlight">
+  <h2>Our Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Project SOCH</h3>
+      <p>
+        Career awareness and life-direction sessions helping students
+        understand themselves before choosing their future.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Project SHABD</h3>
+      <p>
+        Communication, spoken English, and confidence-building programs
+        for children and youth.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Project SAMVEDNA</h3>
+      <p>
+        Safe spaces for mental and emotional well-being through
+        conversations, reflection, and support.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Project KRIYA</h3>
+      <p>
+        Learning through activities, art, experiments, and joyful
+        engagement for young learners.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="impact">
+  <h2>What Sets Us Apart</h2>
+  <div class="grid">
+    <div class="card">✔ Ground-level work with real communities</div>
+    <div class="card">✔ Safe, judgment-free learning spaces</div>
+    <div class="card">✔ Consistency over one-day events</div>
+    <div class="card">✔ Strong volunteer-driven ecosystem</div>
+    <div class="card">✔ Collaboration with schools & NGOs</div>
+    <div class="card">✔ Focus on dignity, empathy & action</div>
+  </div>
+</section>
+
+<section id="join" class="highlight">
+  <h2>Be a Part of UDAAN</h2>
+  <p class="text-center">
+    Whether you are a volunteer, mentor, educator, or supporter—
+    there is a place for you at Project UDAAN.
+  </p>
+  <p class="text-center">
+    <a href="#" class="btn">Volunteer With Us</a>
+    <a href="#" class="btn">Collaborate</a>
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p class="text-center">
+    📧 Email: projectudaan@gmail.com <br/>
+    📍 Location: Delhi, India
+  </p>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h3>Project UDAAN</h3>
+      <p>Making a difference, one step at a time.</p>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <p>
+        Instagram<br/>
+        LinkedIn<br/>
+        WhatsApp
+      </p>
+    </div>
+  </div>
+  <div class="copyright">
+    © Project UDAAN. All Rights Reserved.
+  </div>
+</footer>
+
+</body>
+</html>
